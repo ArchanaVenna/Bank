@@ -1,0 +1,307 @@
+2025-09-01T11:17:05.171+05:30  INFO 6056 --- [FeedBackService] [restartedMain] c.w.archana.FeedBackServiceApplication   : Starting FeedBackServiceApplication using Java 21.0.7 with PID 6056 (D:\Capstone Project\FeedBackService\target\classes started by sss in D:\Capstone Project\FeedBackService)
+2025-09-01T11:17:05.175+05:30  INFO 6056 --- [FeedBackService] [restartedMain] c.w.archana.FeedBackServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-01T11:17:05.230+05:30  INFO 6056 --- [FeedBackService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:9093
+2025-09-01T11:17:05.231+05:30  INFO 6056 --- [FeedBackService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=FeedBackService, profiles=[default], label=null, version=577b693cfd8cfeb4cb55e085595edf2a58283140, state=
+2025-09-01T11:17:05.233+05:30  INFO 6056 --- [FeedBackService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-01T11:17:05.235+05:30  INFO 6056 --- [FeedBackService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-01T11:17:08.001+05:30  INFO 6056 --- [FeedBackService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-01T11:17:08.153+05:30  INFO 6056 --- [FeedBackService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 141 ms. Found 1 JPA repository interface.
+2025-09-01T11:17:08.386+05:30  INFO 6056 --- [FeedBackService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=d3dc97b7-8f98-3b18-887f-ca99b8a8bf81
+2025-09-01T11:17:08.959+05:30  INFO 6056 --- [FeedBackService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8087 (http)
+2025-09-01T11:17:08.974+05:30  INFO 6056 --- [FeedBackService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-01T11:17:08.975+05:30  INFO 6056 --- [FeedBackService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-01T11:17:09.048+05:30  INFO 6056 --- [FeedBackService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-01T11:17:09.049+05:30  INFO 6056 --- [FeedBackService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3814 ms
+2025-09-01T11:17:09.448+05:30  INFO 6056 --- [FeedBackService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-01T11:17:09.507+05:30  INFO 6056 --- [FeedBackService] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-01T11:17:09.544+05:30  INFO 6056 --- [FeedBackService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-01T11:17:09.896+05:30  INFO 6056 --- [FeedBackService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-01T11:17:09.932+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-01T11:17:11.279+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4462048d
+2025-09-01T11:17:11.282+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-01T11:17:11.596+05:30  WARN 6056 --- [FeedBackService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-01T11:17:11.622+05:30  INFO 6056 --- [FeedBackService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-01T11:17:12.658+05:30  INFO 6056 --- [FeedBackService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-01T11:17:12.842+05:30  INFO 6056 --- [FeedBackService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:17:13.252+05:30  WARN 6056 --- [FeedBackService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-01T11:17:13.309+05:30  WARN 6056 --- [FeedBackService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-01T11:17:14.209+05:30  INFO 6056 --- [FeedBackService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-01T11:17:14.238+05:30  WARN 6056 --- [FeedBackService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-01T11:17:14.254+05:30  INFO 6056 --- [FeedBackService] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2025-09-01T11:17:14.370+05:30  INFO 6056 --- [FeedBackService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-01T11:17:14.396+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-01T11:17:14.402+05:30  INFO 6056 --- [FeedBackService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T11:17:14.411+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-01T11:17:14.411+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-01T11:17:14.411+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-01T11:17:14.411+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-01T11:17:14.411+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-01T11:17:14.412+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-01T11:17:14.412+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-01T11:17:14.826+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-01T11:17:14.827+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-01T11:17:14.830+05:30  INFO 6056 --- [FeedBackService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-01T11:17:14.832+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756705634832 with initial instances count: 6
+2025-09-01T11:17:14.836+05:30  INFO 6056 --- [FeedBackService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application FEEDBACKSERVICE with eureka with status UP
+2025-09-01T11:17:14.837+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756705634837, current=UP, previous=STARTING]
+2025-09-01T11:17:14.840+05:30  INFO 6056 --- [FeedBackService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FEEDBACKSERVICE/DESKTOP-EM164SF:FeedBackService:8087: registering service...
+2025-09-01T11:17:14.846+05:30  INFO 6056 --- [FeedBackService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application FEEDBACKSERVICE with eureka with status DOWN
+2025-09-01T11:17:14.846+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756705634846, current=DOWN, previous=UP]
+2025-09-01T11:17:14.846+05:30  WARN 6056 --- [FeedBackService] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-09-01T11:17:14.856+05:30  INFO 6056 --- [FeedBackService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:17:14.861+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-01T11:17:14.893+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-09-01T11:17:14.896+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-01T11:17:15.145+05:30  INFO 6056 --- [FeedBackService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FEEDBACKSERVICE/DESKTOP-EM164SF:FeedBackService:8087 - registration status: 204
+2025-09-01T11:17:15.147+05:30  INFO 6056 --- [FeedBackService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FEEDBACKSERVICE/DESKTOP-EM164SF:FeedBackService:8087: registering service...
+2025-09-01T11:17:15.154+05:30  INFO 6056 --- [FeedBackService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FEEDBACKSERVICE/DESKTOP-EM164SF:FeedBackService:8087 - registration status: 204
+2025-09-01T11:17:15.154+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-09-01T11:17:15.175+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FEEDBACKSERVICE/DESKTOP-EM164SF:FeedBackService:8087 - deregister  status: 200
+2025-09-01T11:17:15.176+05:30  INFO 6056 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-09-01T11:17:15.203+05:30  INFO 6056 --- [FeedBackService] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-01T11:17:15.241+05:30 ERROR 6056 --- [FeedBackService] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8087 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8087 or configure this application to listen on another port.
+
+2025-09-01T11:18:15.755+05:30  INFO 8248 --- [FeedBackService] [restartedMain] c.w.archana.FeedBackServiceApplication   : Starting FeedBackServiceApplication using Java 21.0.7 with PID 8248 (D:\Capstone Project\FeedBackService\target\classes started by sss in D:\Capstone Project\FeedBackService)
+2025-09-01T11:18:15.758+05:30  INFO 8248 --- [FeedBackService] [restartedMain] c.w.archana.FeedBackServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-01T11:18:15.822+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:9093
+2025-09-01T11:18:15.823+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=FeedBackService, profiles=[default], label=null, version=577b693cfd8cfeb4cb55e085595edf2a58283140, state=
+2025-09-01T11:18:15.826+05:30  INFO 8248 --- [FeedBackService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-01T11:18:15.826+05:30  INFO 8248 --- [FeedBackService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-01T11:18:17.088+05:30  INFO 8248 --- [FeedBackService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-01T11:18:17.245+05:30  INFO 8248 --- [FeedBackService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 147 ms. Found 1 JPA repository interface.
+2025-09-01T11:18:17.462+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=d3dc97b7-8f98-3b18-887f-ca99b8a8bf81
+2025-09-01T11:18:18.023+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8087 (http)
+2025-09-01T11:18:18.043+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-01T11:18:18.043+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-01T11:18:18.119+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-01T11:18:18.119+05:30  INFO 8248 --- [FeedBackService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2292 ms
+2025-09-01T11:18:18.519+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-01T11:18:18.578+05:30  INFO 8248 --- [FeedBackService] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-01T11:18:18.621+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-01T11:18:18.899+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-01T11:18:18.939+05:30  INFO 8248 --- [FeedBackService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-01T11:18:19.355+05:30  INFO 8248 --- [FeedBackService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@33fbd16a
+2025-09-01T11:18:19.357+05:30  INFO 8248 --- [FeedBackService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-01T11:18:19.434+05:30  WARN 8248 --- [FeedBackService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-01T11:18:19.453+05:30  INFO 8248 --- [FeedBackService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-01T11:18:20.345+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-01T11:18:20.414+05:30  INFO 8248 --- [FeedBackService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:18:20.773+05:30  WARN 8248 --- [FeedBackService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-01T11:18:20.821+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-09-01T11:18:21.661+05:30  INFO 8248 --- [FeedBackService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-01T11:18:21.691+05:30  WARN 8248 --- [FeedBackService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-01T11:18:21.704+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2025-09-01T11:18:21.805+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-01T11:18:21.830+05:30  INFO 8248 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-01T11:18:21.834+05:30  INFO 8248 --- [FeedBackService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T11:18:21.844+05:30  INFO 8248 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-01T11:18:21.845+05:30  INFO 8248 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-01T11:18:21.845+05:30  INFO 8248 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-01T11:18:21.845+05:30  INFO 8248 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-01T11:18:21.845+05:30  INFO 8248 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-01T11:18:21.845+05:30  INFO 8248 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-01T11:18:21.845+05:30  INFO 8248 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-01T11:18:22.166+05:30  INFO 8248 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-01T11:18:22.168+05:30  INFO 8248 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-01T11:18:22.170+05:30  INFO 8248 --- [FeedBackService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-01T11:18:22.174+05:30  INFO 8248 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756705702174 with initial instances count: 6
+2025-09-01T11:18:22.178+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application FEEDBACKSERVICE with eureka with status UP
+2025-09-01T11:18:22.178+05:30  INFO 8248 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756705702178, current=UP, previous=STARTING]
+2025-09-01T11:18:22.180+05:30  INFO 8248 --- [FeedBackService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FEEDBACKSERVICE/DESKTOP-EM164SF:FeedBackService:8087: registering service...
+2025-09-01T11:18:22.225+05:30  INFO 8248 --- [FeedBackService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8087 (http) with context path '/'
+2025-09-01T11:18:22.226+05:30  INFO 8248 --- [FeedBackService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8087
+2025-09-01T11:18:22.233+05:30  INFO 8248 --- [FeedBackService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FEEDBACKSERVICE/DESKTOP-EM164SF:FeedBackService:8087 - registration status: 204
+2025-09-01T11:18:22.250+05:30  INFO 8248 --- [FeedBackService] [restartedMain] c.w.archana.FeedBackServiceApplication   : Started FeedBackServiceApplication in 8.277 seconds (process running for 9.327)
+2025-09-01T11:18:22.716+05:30  INFO 8248 --- [FeedBackService] [RMI TCP Connection(9)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-01T11:18:22.716+05:30  INFO 8248 --- [FeedBackService] [RMI TCP Connection(9)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-01T11:18:22.718+05:30  INFO 8248 --- [FeedBackService] [RMI TCP Connection(9)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-09-01T11:18:40.354+05:30  INFO 8248 --- [FeedBackService] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-09-01T11:18:40.356+05:30  INFO 8248 --- [FeedBackService] [Thread-5] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application FEEDBACKSERVICE with eureka with status DOWN
+2025-09-01T11:18:40.356+05:30  INFO 8248 --- [FeedBackService] [Thread-5] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756705720356, current=DOWN, previous=UP]
+2025-09-01T11:18:40.356+05:30  INFO 8248 --- [FeedBackService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FEEDBACKSERVICE/DESKTOP-EM164SF:FeedBackService:8087: registering service...
+2025-09-01T11:18:40.360+05:30  INFO 8248 --- [FeedBackService] [Thread-5] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-01T11:18:40.367+05:30  INFO 8248 --- [FeedBackService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-01T11:18:40.373+05:30  INFO 8248 --- [FeedBackService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FEEDBACKSERVICE/DESKTOP-EM164SF:FeedBackService:8087 - registration status: 204
+2025-09-01T11:18:40.384+05:30  INFO 8248 --- [FeedBackService] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:18:40.387+05:30  INFO 8248 --- [FeedBackService] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-01T11:18:40.395+05:30  INFO 8248 --- [FeedBackService] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-09-01T11:18:40.396+05:30  INFO 8248 --- [FeedBackService] [Thread-5] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-01T11:19:04.512+05:30  INFO 11500 --- [FeedBackService] [restartedMain] c.w.archana.FeedBackServiceApplication   : Starting FeedBackServiceApplication using Java 21.0.7 with PID 11500 (D:\Capstone Project\FeedBackService\target\classes started by sss in D:\Capstone Project\FeedBackService)
+2025-09-01T11:19:04.515+05:30  INFO 11500 --- [FeedBackService] [restartedMain] c.w.archana.FeedBackServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-01T11:19:04.572+05:30  INFO 11500 --- [FeedBackService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:9093
+2025-09-01T11:19:04.572+05:30  INFO 11500 --- [FeedBackService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=FeedBackService, profiles=[default], label=null, version=577b693cfd8cfeb4cb55e085595edf2a58283140, state=
+2025-09-01T11:19:04.573+05:30  INFO 11500 --- [FeedBackService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-01T11:19:04.574+05:30  INFO 11500 --- [FeedBackService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-01T11:19:06.196+05:30  INFO 11500 --- [FeedBackService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-01T11:19:06.339+05:30  INFO 11500 --- [FeedBackService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 134 ms. Found 1 JPA repository interface.
+2025-09-01T11:19:06.582+05:30  INFO 11500 --- [FeedBackService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=d3dc97b7-8f98-3b18-887f-ca99b8a8bf81
+2025-09-01T11:19:07.143+05:30  INFO 11500 --- [FeedBackService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8089 (http)
+2025-09-01T11:19:07.157+05:30  INFO 11500 --- [FeedBackService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-01T11:19:07.159+05:30  INFO 11500 --- [FeedBackService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-01T11:19:07.231+05:30  INFO 11500 --- [FeedBackService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-01T11:19:07.231+05:30  INFO 11500 --- [FeedBackService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2657 ms
+2025-09-01T11:19:07.645+05:30  INFO 11500 --- [FeedBackService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-01T11:19:07.699+05:30  INFO 11500 --- [FeedBackService] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-01T11:19:07.740+05:30  INFO 11500 --- [FeedBackService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-01T11:19:08.018+05:30  INFO 11500 --- [FeedBackService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-01T11:19:08.056+05:30  INFO 11500 --- [FeedBackService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-01T11:19:08.472+05:30  INFO 11500 --- [FeedBackService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@447c0fda
+2025-09-01T11:19:08.474+05:30  INFO 11500 --- [FeedBackService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-01T11:19:08.563+05:30  WARN 11500 --- [FeedBackService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-01T11:19:08.586+05:30  INFO 11500 --- [FeedBackService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-01T11:19:09.732+05:30  INFO 11500 --- [FeedBackService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-01T11:19:10.298+05:30  INFO 11500 --- [FeedBackService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:19:10.682+05:30  WARN 11500 --- [FeedBackService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-01T11:19:10.737+05:30  WARN 11500 --- [FeedBackService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-01T11:19:11.667+05:30  INFO 11500 --- [FeedBackService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-01T11:19:11.701+05:30  WARN 11500 --- [FeedBackService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-01T11:19:11.715+05:30  INFO 11500 --- [FeedBackService] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2025-09-01T11:19:11.826+05:30  INFO 11500 --- [FeedBackService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-01T11:19:11.854+05:30  INFO 11500 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-01T11:19:11.859+05:30  INFO 11500 --- [FeedBackService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T11:19:11.872+05:30  INFO 11500 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-01T11:19:11.873+05:30  INFO 11500 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-01T11:19:11.873+05:30  INFO 11500 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-01T11:19:11.873+05:30  INFO 11500 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-01T11:19:11.873+05:30  INFO 11500 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-01T11:19:11.873+05:30  INFO 11500 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-01T11:19:11.873+05:30  INFO 11500 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-01T11:19:12.226+05:30  INFO 11500 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-01T11:19:12.228+05:30  INFO 11500 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-01T11:19:12.231+05:30  INFO 11500 --- [FeedBackService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-01T11:19:12.232+05:30  INFO 11500 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756705752232 with initial instances count: 7
+2025-09-01T11:19:12.236+05:30  INFO 11500 --- [FeedBackService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application FEEDBACKSERVICE with eureka with status UP
+2025-09-01T11:19:12.237+05:30  INFO 11500 --- [FeedBackService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756705752237, current=UP, previous=STARTING]
+2025-09-01T11:19:12.239+05:30  INFO 11500 --- [FeedBackService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FEEDBACKSERVICE/DESKTOP-EM164SF:FeedBackService:8089: registering service...
+2025-09-01T11:19:12.265+05:30  INFO 11500 --- [FeedBackService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8089 (http) with context path '/'
+2025-09-01T11:19:12.266+05:30  INFO 11500 --- [FeedBackService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8089
+2025-09-01T11:19:12.300+05:30  INFO 11500 --- [FeedBackService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FEEDBACKSERVICE/DESKTOP-EM164SF:FeedBackService:8089 - registration status: 204
+2025-09-01T11:19:12.309+05:30  INFO 11500 --- [FeedBackService] [restartedMain] c.w.archana.FeedBackServiceApplication   : Started FeedBackServiceApplication in 9.712 seconds (process running for 10.897)
+2025-09-01T11:19:12.973+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(4)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-01T11:19:12.974+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(4)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-01T11:19:12.975+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(4)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-09-01T11:24:11.876+05:30  INFO 11500 --- [FeedBackService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T11:29:11.889+05:30  INFO 11500 --- [FeedBackService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T11:34:11.926+05:30  INFO 11500 --- [FeedBackService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T11:38:13.876+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(43)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:13.879+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(41)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:13.878+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(44)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:13.879+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(39)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:13.879+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(45)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:13.889+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(42)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:13.894+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(30)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:13.899+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(40)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:13.904+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(46)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:14.013+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(43)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application FEEDBACKSERVICE with eureka with status DOWN
+2025-09-01T11:38:14.014+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(43)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756706894014, current=DOWN, previous=UP]
+2025-09-01T11:38:14.018+05:30  INFO 11500 --- [FeedBackService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FEEDBACKSERVICE/DESKTOP-EM164SF:FeedBackService:8089: registering service...
+2025-09-01T11:38:14.174+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(47)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:14.227+05:30  INFO 11500 --- [FeedBackService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FEEDBACKSERVICE/DESKTOP-EM164SF:FeedBackService:8089 - registration status: 204
+2025-09-01T11:38:14.377+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(48)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:14.418+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(49)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:14.502+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(43)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-01T11:38:14.601+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(50)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:14.693+05:30  INFO 11500 --- [FeedBackService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown aborted with one or more requests still active
+2025-09-01T11:38:15.057+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(51)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:15.057+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(52)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:15.163+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(53)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:14.764+05:30  WARN 11500 --- [FeedBackService] [RMI TCP Connection(43)-127.0.0.1] org.apache.tomcat.util.net.Acceptor      : Interrupt was received while waiting for the acceptor thread [http-nio-8089-Acceptor] to stop
+
+java.lang.InterruptedException: null
+	at java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer.tryAcquireSharedNanos(AbstractQueuedSynchronizer.java:1133) ~[na:na]
+	at java.base/java.util.concurrent.CountDownLatch.await(CountDownLatch.java:276) ~[na:na]
+	at org.apache.tomcat.util.net.Acceptor.stopMillis(Acceptor.java:184) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.util.net.NioEndpoint.stopInternal(NioEndpoint.java:328) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.util.net.AbstractEndpoint.stop(AbstractEndpoint.java:1522) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.coyote.AbstractProtocol.stop(AbstractProtocol.java:721) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.connector.Connector.stopInternal(Connector.java:1123) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.StandardService.removeConnector(StandardService.java:299) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.lambda$removeServiceConnectors$1(TomcatWebServer.java:173) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.doWithConnectors(TomcatWebServer.java:192) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.removeServiceConnectors(TomcatWebServer.java:170) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.stop(TomcatWebServer.java:358) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.web.servlet.context.WebServerStartStopLifecycle.stop(WebServerStartStopLifecycle.java:53) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.context.SmartLifecycle.stop(SmartLifecycle.java:120) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStop(DefaultLifecycleProcessor.java:463) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.stop(DefaultLifecycleProcessor.java:618) ~[spring-context-6.2.10.jar:6.2.10]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[na:na]
+	at org.springframework.context.support.DefaultLifecycleProcessor.stopBeans(DefaultLifecycleProcessor.java:432) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.DefaultLifecycleProcessor.onClose(DefaultLifecycleProcessor.java:323) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1172) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:179) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1126) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin.shutdown(SpringApplicationAdminMXBeanRegistrar.java:160) ~[spring-boot-3.5.5.jar:3.5.5]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at sun.reflect.misc.Trampoline.invoke(MethodUtil.java:64) ~[na:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at java.base/sun.reflect.misc.MethodUtil.invoke(MethodUtil.java:97) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.ConvertingMethod.invokeWithOpenReturn(ConvertingMethod.java:193) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.ConvertingMethod.invokeWithOpenReturn(ConvertingMethod.java:175) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.MXBeanIntrospector.invokeM2(MXBeanIntrospector.java:115) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.MXBeanIntrospector.invokeM2(MXBeanIntrospector.java:52) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.MBeanIntrospector.invokeM(MBeanIntrospector.java:236) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.PerInterface.invoke(PerInterface.java:138) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.MBeanSupport.invoke(MBeanSupport.java:252) ~[na:na]
+	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.invoke(DefaultMBeanServerInterceptor.java:803) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.invoke(JmxMBeanServer.java:802) ~[na:na]
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.doOperation(RMIConnectionImpl.java:1472) ~[na:na]
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl$PrivilegedOperation.run(RMIConnectionImpl.java:1310) ~[na:na]
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.doPrivilegedOperation(RMIConnectionImpl.java:1405) ~[na:na]
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.invoke(RMIConnectionImpl.java:829) ~[na:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360) ~[na:na]
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200) ~[na:na]
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197) ~[na:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714) ~[na:na]
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196) ~[na:na]
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598) ~[na:na]
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844) ~[na:na]
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721) ~[na:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) ~[na:na]
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2025-09-01T11:38:15.304+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(54)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:15.449+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(55)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:15.514+05:30  INFO 11500 --- [FeedBackService] [RMI TCP Connection(43)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'

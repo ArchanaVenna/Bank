@@ -1,0 +1,727 @@
+2025-09-01T11:14:37.721+05:30  INFO 10064 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Starting AuditLogServiceApplication using Java 21.0.7 with PID 10064 (D:\Capstone Project\AuditLogService\target\classes started by sss in D:\Capstone Project\AuditLogService)
+2025-09-01T11:14:37.725+05:30  INFO 10064 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-01T11:14:37.777+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:9093
+2025-09-01T11:14:37.777+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=AuditLogService, profiles=[default], label=null, version=577b693cfd8cfeb4cb55e085595edf2a58283140, state=
+2025-09-01T11:14:37.795+05:30  INFO 10064 --- [AuditLogService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-01T11:14:37.795+05:30  INFO 10064 --- [AuditLogService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-01T11:14:42.454+05:30  INFO 10064 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-01T11:14:42.691+05:30  INFO 10064 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 226 ms. Found 1 JPA repository interface.
+2025-09-01T11:14:42.931+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2f41227d-e08c-35eb-8770-97057aeba850
+2025-09-01T11:14:44.031+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-09-01T11:14:44.052+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-01T11:14:44.053+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-01T11:14:44.167+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-01T11:14:44.167+05:30  INFO 10064 --- [AuditLogService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 6371 ms
+2025-09-01T11:14:44.787+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-01T11:14:44.885+05:30  INFO 10064 --- [AuditLogService] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-01T11:14:44.936+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-01T11:14:45.719+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-01T11:14:45.766+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-01T11:14:46.982+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@53a21001
+2025-09-01T11:14:46.984+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-01T11:14:47.126+05:30  WARN 10064 --- [AuditLogService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-01T11:14:47.149+05:30  INFO 10064 --- [AuditLogService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-01T11:14:48.168+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-01T11:14:48.639+05:30  INFO 10064 --- [AuditLogService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:14:49.078+05:30  WARN 10064 --- [AuditLogService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-01T11:14:50.112+05:30  WARN 10064 --- [AuditLogService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-01T11:14:50.139+05:30  INFO 10064 --- [AuditLogService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-01T11:14:50.184+05:30  WARN 10064 --- [AuditLogService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-01T11:14:50.216+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2025-09-01T11:14:50.453+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-01T11:14:50.497+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-01T11:14:50.502+05:30  INFO 10064 --- [AuditLogService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T11:14:50.521+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-01T11:14:50.521+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-01T11:14:50.521+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-01T11:14:50.521+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-01T11:14:50.522+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-01T11:14:50.522+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-01T11:14:50.522+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-01T11:14:51.031+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-01T11:14:51.033+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-01T11:14:51.035+05:30  INFO 10064 --- [AuditLogService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-01T11:14:51.037+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756705491037 with initial instances count: 5
+2025-09-01T11:14:51.043+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application AUDITLOGSERVICE with eureka with status UP
+2025-09-01T11:14:51.043+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756705491043, current=UP, previous=STARTING]
+2025-09-01T11:14:51.045+05:30  INFO 10064 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T11:14:51.080+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-09-01T11:14:51.081+05:30  INFO 10064 --- [AuditLogService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2025-09-01T11:14:51.103+05:30  INFO 10064 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T11:14:51.103+05:30  INFO 10064 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Started AuditLogServiceApplication in 18.202 seconds (process running for 19.754)
+2025-09-01T11:14:53.050+05:30  INFO 10064 --- [AuditLogService] [RMI TCP Connection(5)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-01T11:14:53.050+05:30  INFO 10064 --- [AuditLogService] [RMI TCP Connection(5)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-01T11:14:53.052+05:30  INFO 10064 --- [AuditLogService] [RMI TCP Connection(5)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-09-01T11:19:50.537+05:30  INFO 10064 --- [AuditLogService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T11:23:12.610+05:30  INFO 10064 --- [AuditLogService] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (0 additions, 0 deletions, 2 modifications)
+2025-09-01T11:23:13.633+05:30  INFO 10064 --- [AuditLogService] [Thread-1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application AUDITLOGSERVICE with eureka with status DOWN
+2025-09-01T11:23:13.667+05:30  INFO 10064 --- [AuditLogService] [Thread-1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756705993667, current=DOWN, previous=UP]
+2025-09-01T11:23:13.681+05:30  INFO 10064 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T11:23:13.854+05:30  INFO 10064 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T11:23:19.139+05:30  INFO 10064 --- [AuditLogService] [Thread-1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-01T11:23:20.512+05:30  INFO 10064 --- [AuditLogService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-01T11:23:24.092+05:30  INFO 10064 --- [AuditLogService] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:23:25.372+05:30  INFO 10064 --- [AuditLogService] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-01T11:23:26.397+05:30  INFO 10064 --- [AuditLogService] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-09-01T11:23:26.436+05:30  INFO 10064 --- [AuditLogService] [Thread-1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-01T11:23:29.550+05:30  INFO 10064 --- [AuditLogService] [Thread-1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-09-01T11:23:31.027+05:30  INFO 10064 --- [AuditLogService] [Thread-1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - deregister  status: 200
+2025-09-01T11:23:31.186+05:30  INFO 10064 --- [AuditLogService] [Thread-1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-09-01T11:23:39.560+05:30  INFO 10064 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Starting AuditLogServiceApplication using Java 21.0.7 with PID 10064 (D:\Capstone Project\AuditLogService\target\classes started by sss in D:\Capstone Project\AuditLogService)
+2025-09-01T11:23:39.560+05:30  INFO 10064 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-01T11:23:39.564+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:9093
+2025-09-01T11:23:39.564+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=AuditLogService, profiles=[default], label=null, version=577b693cfd8cfeb4cb55e085595edf2a58283140, state=
+2025-09-01T11:23:41.964+05:30  INFO 10064 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-01T11:23:42.015+05:30  INFO 10064 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 47 ms. Found 1 JPA repository interface.
+2025-09-01T11:23:42.156+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2f41227d-e08c-35eb-8770-97057aeba850
+2025-09-01T11:23:42.409+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-09-01T11:23:42.413+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-01T11:23:42.413+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-01T11:23:42.510+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-01T11:23:42.510+05:30  INFO 10064 --- [AuditLogService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2946 ms
+2025-09-01T11:23:42.680+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-01T11:23:42.687+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-01T11:23:42.740+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-01T11:23:42.742+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2025-09-01T11:23:42.893+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2a3f120
+2025-09-01T11:23:42.894+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2025-09-01T11:23:42.897+05:30  WARN 10064 --- [AuditLogService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-01T11:23:42.897+05:30  INFO 10064 --- [AuditLogService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-01T11:23:43.074+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-01T11:23:43.221+05:30  INFO 10064 --- [AuditLogService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:23:43.334+05:30  WARN 10064 --- [AuditLogService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-01T11:23:43.658+05:30  WARN 10064 --- [AuditLogService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-01T11:23:43.682+05:30  INFO 10064 --- [AuditLogService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-01T11:23:43.707+05:30  WARN 10064 --- [AuditLogService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-01T11:23:43.731+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2025-09-01T11:23:43.794+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-01T11:23:43.797+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-01T11:23:43.799+05:30  INFO 10064 --- [AuditLogService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T11:23:43.799+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-01T11:23:43.799+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-01T11:23:43.799+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-01T11:23:43.799+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-01T11:23:43.799+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-01T11:23:43.799+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-01T11:23:43.799+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-01T11:23:44.013+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-01T11:23:44.014+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-01T11:23:44.014+05:30  INFO 10064 --- [AuditLogService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-01T11:23:44.015+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756706024015 with initial instances count: 8
+2025-09-01T11:23:44.017+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application AUDITLOGSERVICE with eureka with status UP
+2025-09-01T11:23:44.017+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756706024017, current=UP, previous=STARTING]
+2025-09-01T11:23:44.017+05:30  INFO 10064 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T11:23:44.036+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-09-01T11:23:44.036+05:30  INFO 10064 --- [AuditLogService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2025-09-01T11:23:44.038+05:30  INFO 10064 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T11:23:44.057+05:30  INFO 10064 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Started AuditLogServiceApplication in 6.587 seconds (process running for 552.708)
+2025-09-01T11:23:44.061+05:30  INFO 10064 --- [AuditLogService] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-09-01T11:27:24.784+05:30  INFO 10064 --- [AuditLogService] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-09-01T11:27:24.786+05:30  INFO 10064 --- [AuditLogService] [Thread-7] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application AUDITLOGSERVICE with eureka with status DOWN
+2025-09-01T11:27:24.786+05:30  INFO 10064 --- [AuditLogService] [Thread-7] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756706244786, current=DOWN, previous=UP]
+2025-09-01T11:27:24.786+05:30  INFO 10064 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T11:27:24.787+05:30  INFO 10064 --- [AuditLogService] [Thread-7] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-01T11:27:24.794+05:30  INFO 10064 --- [AuditLogService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-01T11:27:24.800+05:30  INFO 10064 --- [AuditLogService] [Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:27:24.801+05:30  INFO 10064 --- [AuditLogService] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2025-09-01T11:27:24.804+05:30  INFO 10064 --- [AuditLogService] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2025-09-01T11:27:24.804+05:30  INFO 10064 --- [AuditLogService] [Thread-7] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-01T11:27:24.818+05:30  INFO 10064 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T11:27:24.819+05:30  INFO 10064 --- [AuditLogService] [Thread-7] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-09-01T11:27:24.825+05:30  INFO 10064 --- [AuditLogService] [Thread-7] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - deregister  status: 200
+2025-09-01T11:27:24.826+05:30  INFO 10064 --- [AuditLogService] [Thread-7] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-09-01T11:27:26.768+05:30  INFO 10064 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Starting AuditLogServiceApplication using Java 21.0.7 with PID 10064 (D:\Capstone Project\AuditLogService\target\classes started by sss in D:\Capstone Project\AuditLogService)
+2025-09-01T11:27:26.768+05:30  INFO 10064 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-01T11:27:26.770+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:9093
+2025-09-01T11:27:26.771+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=AuditLogService, profiles=[default], label=null, version=577b693cfd8cfeb4cb55e085595edf2a58283140, state=
+2025-09-01T11:27:27.264+05:30  INFO 10064 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-01T11:27:27.273+05:30  INFO 10064 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 1 JPA repository interface.
+2025-09-01T11:27:27.381+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2f41227d-e08c-35eb-8770-97057aeba850
+2025-09-01T11:27:27.484+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-09-01T11:27:27.486+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-01T11:27:27.486+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-01T11:27:27.591+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-01T11:27:27.593+05:30  INFO 10064 --- [AuditLogService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 822 ms
+2025-09-01T11:27:27.732+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-01T11:27:27.734+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-01T11:27:27.744+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-01T11:27:27.745+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2025-09-01T11:27:27.799+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1ca7af34
+2025-09-01T11:27:27.799+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2025-09-01T11:27:27.801+05:30  WARN 10064 --- [AuditLogService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-01T11:27:27.803+05:30  INFO 10064 --- [AuditLogService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-01T11:27:27.843+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-01T11:27:28.171+05:30  INFO 10064 --- [AuditLogService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:27:28.262+05:30  WARN 10064 --- [AuditLogService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-01T11:27:28.626+05:30  WARN 10064 --- [AuditLogService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-01T11:27:28.647+05:30  INFO 10064 --- [AuditLogService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-01T11:27:28.663+05:30  WARN 10064 --- [AuditLogService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-01T11:27:28.673+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2025-09-01T11:27:28.709+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-01T11:27:28.713+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-01T11:27:28.714+05:30  INFO 10064 --- [AuditLogService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T11:27:28.714+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-01T11:27:28.714+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-01T11:27:28.714+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-01T11:27:28.714+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-01T11:27:28.714+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-01T11:27:28.714+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-01T11:27:28.714+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-01T11:27:28.779+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-01T11:27:28.779+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-01T11:27:28.779+05:30  INFO 10064 --- [AuditLogService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-01T11:27:28.781+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756706248781 with initial instances count: 8
+2025-09-01T11:27:28.783+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application AUDITLOGSERVICE with eureka with status UP
+2025-09-01T11:27:28.783+05:30  INFO 10064 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756706248783, current=UP, previous=STARTING]
+2025-09-01T11:27:28.784+05:30  INFO 10064 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T11:27:28.787+05:30  INFO 10064 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-09-01T11:27:28.787+05:30  INFO 10064 --- [AuditLogService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2025-09-01T11:27:28.805+05:30  INFO 10064 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T11:27:28.811+05:30  INFO 10064 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Started AuditLogServiceApplication in 3.854 seconds (process running for 777.461)
+2025-09-01T11:27:28.813+05:30  INFO 10064 --- [AuditLogService] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-09-01T11:31:12.800+05:30  INFO 10064 --- [AuditLogService] [RMI TCP Connection(32)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:31:12.804+05:30  INFO 10064 --- [AuditLogService] [RMI TCP Connection(32)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application AUDITLOGSERVICE with eureka with status DOWN
+2025-09-01T11:31:12.805+05:30  INFO 10064 --- [AuditLogService] [RMI TCP Connection(32)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756706472805, current=DOWN, previous=UP]
+2025-09-01T11:31:12.805+05:30  INFO 10064 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T11:31:12.809+05:30  INFO 10064 --- [AuditLogService] [RMI TCP Connection(32)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-01T11:31:12.816+05:30  INFO 10064 --- [AuditLogService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-01T11:31:12.824+05:30  INFO 10064 --- [AuditLogService] [RMI TCP Connection(32)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:31:12.824+05:30  INFO 10064 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T11:31:12.827+05:30  INFO 10064 --- [AuditLogService] [RMI TCP Connection(32)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2025-09-01T11:31:12.836+05:30  INFO 10064 --- [AuditLogService] [RMI TCP Connection(32)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2025-09-01T11:31:12.838+05:30  INFO 10064 --- [AuditLogService] [RMI TCP Connection(32)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-01T11:31:15.850+05:30  INFO 10064 --- [AuditLogService] [RMI TCP Connection(32)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-09-01T11:31:15.867+05:30  INFO 10064 --- [AuditLogService] [RMI TCP Connection(32)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - deregister  status: 200
+2025-09-01T11:31:15.868+05:30  INFO 10064 --- [AuditLogService] [RMI TCP Connection(32)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-09-01T11:32:32.137+05:30  INFO 15716 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Starting AuditLogServiceApplication using Java 21.0.7 with PID 15716 (D:\Capstone Project\AuditLogService\target\classes started by sss in D:\Capstone Project\AuditLogService)
+2025-09-01T11:32:32.139+05:30  INFO 15716 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-01T11:32:32.191+05:30  INFO 15716 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:9093
+2025-09-01T11:32:32.191+05:30  INFO 15716 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=AuditLogService, profiles=[default], label=null, version=577b693cfd8cfeb4cb55e085595edf2a58283140, state=
+2025-09-01T11:32:32.194+05:30  INFO 15716 --- [AuditLogService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-01T11:32:32.194+05:30  INFO 15716 --- [AuditLogService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-01T11:32:34.017+05:30  INFO 15716 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-01T11:32:34.205+05:30  INFO 15716 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 175 ms. Found 1 JPA repository interface.
+2025-09-01T11:32:34.443+05:30  INFO 15716 --- [AuditLogService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2f41227d-e08c-35eb-8770-97057aeba850
+2025-09-01T11:32:35.124+05:30  INFO 15716 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-09-01T11:32:35.145+05:30  INFO 15716 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-01T11:32:35.146+05:30  INFO 15716 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-01T11:32:35.241+05:30  INFO 15716 --- [AuditLogService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-01T11:32:35.241+05:30  INFO 15716 --- [AuditLogService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3046 ms
+2025-09-01T11:32:35.723+05:30  INFO 15716 --- [AuditLogService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-01T11:32:35.838+05:30  INFO 15716 --- [AuditLogService] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-01T11:32:35.906+05:30  INFO 15716 --- [AuditLogService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-01T11:32:36.327+05:30  INFO 15716 --- [AuditLogService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-01T11:32:36.364+05:30  INFO 15716 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-01T11:32:36.870+05:30  INFO 15716 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4341542e
+2025-09-01T11:32:36.872+05:30  INFO 15716 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-01T11:32:37.070+05:30  WARN 15716 --- [AuditLogService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-01T11:32:37.093+05:30  INFO 15716 --- [AuditLogService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-01T11:32:38.097+05:30  INFO 15716 --- [AuditLogService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-01T11:32:38.607+05:30  INFO 15716 --- [AuditLogService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:32:38.938+05:30  WARN 15716 --- [AuditLogService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-01T11:32:39.829+05:30  WARN 15716 --- [AuditLogService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-01T11:32:39.860+05:30  INFO 15716 --- [AuditLogService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-01T11:32:39.912+05:30  WARN 15716 --- [AuditLogService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-01T11:32:39.949+05:30  INFO 15716 --- [AuditLogService] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2025-09-01T11:32:40.101+05:30  INFO 15716 --- [AuditLogService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-01T11:32:40.133+05:30  INFO 15716 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-01T11:32:40.137+05:30  INFO 15716 --- [AuditLogService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T11:32:40.148+05:30  INFO 15716 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-01T11:32:40.148+05:30  INFO 15716 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-01T11:32:40.149+05:30  INFO 15716 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-01T11:32:40.149+05:30  INFO 15716 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-01T11:32:40.149+05:30  INFO 15716 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-01T11:32:40.149+05:30  INFO 15716 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-01T11:32:40.149+05:30  INFO 15716 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-01T11:32:40.485+05:30  INFO 15716 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-01T11:32:40.487+05:30  INFO 15716 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-01T11:32:40.489+05:30  INFO 15716 --- [AuditLogService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-01T11:32:40.491+05:30  INFO 15716 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756706560491 with initial instances count: 6
+2025-09-01T11:32:40.496+05:30  INFO 15716 --- [AuditLogService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application AUDITLOGSERVICE with eureka with status UP
+2025-09-01T11:32:40.497+05:30  INFO 15716 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756706560497, current=UP, previous=STARTING]
+2025-09-01T11:32:40.499+05:30  INFO 15716 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T11:32:40.568+05:30  INFO 15716 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T11:32:40.573+05:30  INFO 15716 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-09-01T11:32:40.574+05:30  INFO 15716 --- [AuditLogService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2025-09-01T11:32:40.604+05:30  INFO 15716 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Started AuditLogServiceApplication in 15.493 seconds (process running for 16.862)
+2025-09-01T11:32:40.999+05:30  INFO 15716 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-01T11:32:40.999+05:30  INFO 15716 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-01T11:32:41.002+05:30  INFO 15716 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-09-01T11:34:29.224+05:30  INFO 15716 --- [AuditLogService] [RMI TCP Connection(11)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:34:29.225+05:30  INFO 15716 --- [AuditLogService] [RMI TCP Connection(11)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application AUDITLOGSERVICE with eureka with status DOWN
+2025-09-01T11:34:29.225+05:30  INFO 15716 --- [AuditLogService] [RMI TCP Connection(11)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756706669225, current=DOWN, previous=UP]
+2025-09-01T11:34:29.226+05:30  INFO 15716 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T11:34:29.229+05:30  INFO 15716 --- [AuditLogService] [RMI TCP Connection(11)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-01T11:34:29.233+05:30  INFO 15716 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T11:34:29.239+05:30  INFO 15716 --- [AuditLogService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-01T11:34:29.247+05:30  INFO 15716 --- [AuditLogService] [RMI TCP Connection(11)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:34:29.253+05:30  INFO 15716 --- [AuditLogService] [RMI TCP Connection(11)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-01T11:34:29.262+05:30  INFO 15716 --- [AuditLogService] [RMI TCP Connection(11)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-09-01T11:34:29.265+05:30  INFO 15716 --- [AuditLogService] [RMI TCP Connection(11)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-01T11:34:32.267+05:30  INFO 15716 --- [AuditLogService] [RMI TCP Connection(11)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-09-01T11:34:32.289+05:30  INFO 15716 --- [AuditLogService] [RMI TCP Connection(11)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - deregister  status: 200
+2025-09-01T11:34:32.289+05:30  INFO 15716 --- [AuditLogService] [RMI TCP Connection(11)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-09-01T11:36:35.415+05:30  INFO 10972 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Starting AuditLogServiceApplication using Java 21.0.7 with PID 10972 (D:\Capstone Project\AuditLogService\target\classes started by sss in D:\Capstone Project\AuditLogService)
+2025-09-01T11:36:35.466+05:30  INFO 10972 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-01T11:36:35.542+05:30  INFO 10972 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:9093
+2025-09-01T11:36:35.543+05:30  INFO 10972 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=AuditLogService, profiles=[default], label=null, version=577b693cfd8cfeb4cb55e085595edf2a58283140, state=
+2025-09-01T11:36:35.545+05:30  INFO 10972 --- [AuditLogService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-01T11:36:35.546+05:30  INFO 10972 --- [AuditLogService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-01T11:36:41.462+05:30  INFO 10972 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-01T11:36:41.722+05:30  INFO 10972 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 249 ms. Found 1 JPA repository interface.
+2025-09-01T11:36:42.007+05:30  INFO 10972 --- [AuditLogService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2f41227d-e08c-35eb-8770-97057aeba850
+2025-09-01T11:36:43.545+05:30  INFO 10972 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-09-01T11:36:43.617+05:30  INFO 10972 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-01T11:36:43.618+05:30  INFO 10972 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-01T11:36:43.849+05:30  INFO 10972 --- [AuditLogService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-01T11:36:43.849+05:30  INFO 10972 --- [AuditLogService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 8302 ms
+2025-09-01T11:36:44.565+05:30  INFO 10972 --- [AuditLogService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-01T11:36:44.654+05:30  INFO 10972 --- [AuditLogService] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-01T11:36:44.763+05:30  INFO 10972 --- [AuditLogService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-01T11:36:45.373+05:30  INFO 10972 --- [AuditLogService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-01T11:36:45.440+05:30  INFO 10972 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-01T11:36:46.935+05:30  INFO 10972 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@551ff736
+2025-09-01T11:36:46.939+05:30  INFO 10972 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-01T11:36:47.597+05:30  WARN 10972 --- [AuditLogService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-01T11:36:47.620+05:30  INFO 10972 --- [AuditLogService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-01T11:36:48.734+05:30  INFO 10972 --- [AuditLogService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-01T11:36:49.002+05:30  INFO 10972 --- [AuditLogService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:36:49.344+05:30  WARN 10972 --- [AuditLogService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-01T11:36:50.311+05:30  WARN 10972 --- [AuditLogService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-01T11:36:50.341+05:30  INFO 10972 --- [AuditLogService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-01T11:36:50.383+05:30  WARN 10972 --- [AuditLogService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-01T11:36:50.451+05:30  INFO 10972 --- [AuditLogService] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2025-09-01T11:36:50.666+05:30  INFO 10972 --- [AuditLogService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-01T11:36:50.693+05:30  INFO 10972 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-01T11:36:50.697+05:30  INFO 10972 --- [AuditLogService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T11:36:50.706+05:30  INFO 10972 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-01T11:37:10.264+05:30  INFO 10972 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-01T11:37:10.264+05:30  INFO 10972 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-01T11:37:10.264+05:30  INFO 10972 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-01T11:37:10.264+05:30  INFO 10972 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-01T11:37:10.264+05:30  INFO 10972 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-01T11:37:10.264+05:30  INFO 10972 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-01T11:37:11.133+05:30  INFO 10972 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-01T11:37:11.135+05:30  INFO 10972 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-01T11:37:11.137+05:30  INFO 10972 --- [AuditLogService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-01T11:37:11.139+05:30  INFO 10972 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756706831139 with initial instances count: 6
+2025-09-01T11:37:11.143+05:30  INFO 10972 --- [AuditLogService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application AUDITLOGSERVICE with eureka with status UP
+2025-09-01T11:37:11.144+05:30  INFO 10972 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756706831144, current=UP, previous=STARTING]
+2025-09-01T11:37:11.147+05:30  INFO 10972 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T11:37:11.197+05:30  INFO 10972 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T11:37:11.281+05:30  INFO 10972 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-09-01T11:37:11.283+05:30  INFO 10972 --- [AuditLogService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2025-09-01T11:37:11.316+05:30  INFO 10972 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Started AuditLogServiceApplication in 40.375 seconds (process running for 41.972)
+2025-09-01T11:37:12.302+05:30  INFO 10972 --- [AuditLogService] [RMI TCP Connection(10)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-01T11:37:12.302+05:30  INFO 10972 --- [AuditLogService] [RMI TCP Connection(10)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-01T11:37:12.303+05:30  INFO 10972 --- [AuditLogService] [RMI TCP Connection(10)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-09-01T11:38:12.000+05:30  INFO 10972 --- [AuditLogService] [RMI TCP Connection(13)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:38:12.002+05:30  INFO 10972 --- [AuditLogService] [RMI TCP Connection(13)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application AUDITLOGSERVICE with eureka with status DOWN
+2025-09-01T11:38:12.002+05:30  INFO 10972 --- [AuditLogService] [RMI TCP Connection(13)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756706892002, current=DOWN, previous=UP]
+2025-09-01T11:38:12.002+05:30  INFO 10972 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T11:38:12.006+05:30  INFO 10972 --- [AuditLogService] [RMI TCP Connection(13)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-01T11:38:12.009+05:30  INFO 10972 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T11:38:12.015+05:30  INFO 10972 --- [AuditLogService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-01T11:38:12.049+05:30  INFO 10972 --- [AuditLogService] [RMI TCP Connection(13)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:38:12.056+05:30  INFO 10972 --- [AuditLogService] [RMI TCP Connection(13)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-01T11:38:12.121+05:30  INFO 10972 --- [AuditLogService] [RMI TCP Connection(13)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-09-01T11:38:12.122+05:30  INFO 10972 --- [AuditLogService] [RMI TCP Connection(13)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-01T11:50:50.056+05:30  INFO 12880 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Starting AuditLogServiceApplication using Java 21.0.7 with PID 12880 (D:\Capstone Project\AuditLogService\target\classes started by sss in D:\Capstone Project\AuditLogService)
+2025-09-01T11:50:50.059+05:30  INFO 12880 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-01T11:50:50.124+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:9093
+2025-09-01T11:50:50.125+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=AuditLogService, profiles=[default], label=null, version=577b693cfd8cfeb4cb55e085595edf2a58283140, state=
+2025-09-01T11:50:50.127+05:30  INFO 12880 --- [AuditLogService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-01T11:50:50.127+05:30  INFO 12880 --- [AuditLogService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-01T11:50:51.975+05:30  INFO 12880 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-01T11:50:52.139+05:30  INFO 12880 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 154 ms. Found 1 JPA repository interface.
+2025-09-01T11:50:52.402+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2f41227d-e08c-35eb-8770-97057aeba850
+2025-09-01T11:50:52.985+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-09-01T11:50:53.001+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-01T11:50:53.002+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-01T11:50:53.111+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-01T11:50:53.111+05:30  INFO 12880 --- [AuditLogService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2984 ms
+2025-09-01T11:50:53.606+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-01T11:50:53.702+05:30  INFO 12880 --- [AuditLogService] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-01T11:50:53.764+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-01T11:50:54.136+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-01T11:50:54.180+05:30  INFO 12880 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-01T11:50:54.586+05:30  INFO 12880 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2e2ceb3f
+2025-09-01T11:50:54.587+05:30  INFO 12880 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-01T11:50:54.795+05:30  WARN 12880 --- [AuditLogService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-01T11:50:54.822+05:30  INFO 12880 --- [AuditLogService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-01T11:50:55.982+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-01T11:50:56.049+05:30  INFO 12880 --- [AuditLogService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:50:56.393+05:30  WARN 12880 --- [AuditLogService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-01T11:50:57.313+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-09-01T11:50:57.343+05:30  INFO 12880 --- [AuditLogService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-01T11:50:57.394+05:30  WARN 12880 --- [AuditLogService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-01T11:50:57.432+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2025-09-01T11:50:57.559+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-01T11:50:57.589+05:30  INFO 12880 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-01T11:50:57.594+05:30  INFO 12880 --- [AuditLogService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T11:50:57.604+05:30  INFO 12880 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-01T11:50:57.605+05:30  INFO 12880 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-01T11:50:57.605+05:30  INFO 12880 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-01T11:50:57.605+05:30  INFO 12880 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-01T11:50:57.605+05:30  INFO 12880 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-01T11:50:57.605+05:30  INFO 12880 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-01T11:50:57.605+05:30  INFO 12880 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-01T11:50:57.943+05:30  INFO 12880 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-01T11:50:57.945+05:30  INFO 12880 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-01T11:50:57.947+05:30  INFO 12880 --- [AuditLogService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-01T11:50:57.951+05:30  INFO 12880 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756707657951 with initial instances count: 1
+2025-09-01T11:50:57.956+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application AUDITLOGSERVICE with eureka with status UP
+2025-09-01T11:50:57.957+05:30  INFO 12880 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756707657957, current=UP, previous=STARTING]
+2025-09-01T11:50:57.959+05:30  INFO 12880 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T11:50:57.989+05:30  INFO 12880 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-09-01T11:50:57.990+05:30  INFO 12880 --- [AuditLogService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2025-09-01T11:50:58.033+05:30  INFO 12880 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T11:50:58.034+05:30  INFO 12880 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Started AuditLogServiceApplication in 14.627 seconds (process running for 15.78)
+2025-09-01T11:50:58.940+05:30  INFO 12880 --- [AuditLogService] [RMI TCP Connection(10)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-01T11:50:58.941+05:30  INFO 12880 --- [AuditLogService] [RMI TCP Connection(10)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-01T11:50:58.944+05:30  INFO 12880 --- [AuditLogService] [RMI TCP Connection(10)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-09-01T11:51:13.429+05:30  INFO 12880 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T11:51:13.430+05:30  INFO 12880 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application AUDITLOGSERVICE with eureka with status DOWN
+2025-09-01T11:51:13.431+05:30  INFO 12880 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756707673431, current=DOWN, previous=UP]
+2025-09-01T11:51:13.432+05:30  INFO 12880 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T11:51:13.435+05:30  INFO 12880 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-01T11:51:13.442+05:30  INFO 12880 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T11:51:13.444+05:30  INFO 12880 --- [AuditLogService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-01T11:51:13.464+05:30  INFO 12880 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:51:13.468+05:30  INFO 12880 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-01T11:51:13.478+05:30  INFO 12880 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-09-01T11:51:13.480+05:30  INFO 12880 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-01T11:51:16.482+05:30  INFO 12880 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-09-01T11:51:16.489+05:30  INFO 12880 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - deregister  status: 200
+2025-09-01T11:51:16.489+05:30  INFO 12880 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-09-01T11:56:09.177+05:30  INFO 10864 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Starting AuditLogServiceApplication using Java 21.0.7 with PID 10864 (D:\Capstone Project\AuditLogService\target\classes started by sss in D:\Capstone Project\AuditLogService)
+2025-09-01T11:56:09.179+05:30  INFO 10864 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-01T11:56:09.246+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:9093
+2025-09-01T11:56:09.246+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=AuditLogService, profiles=[default], label=null, version=577b693cfd8cfeb4cb55e085595edf2a58283140, state=
+2025-09-01T11:56:09.249+05:30  INFO 10864 --- [AuditLogService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-01T11:56:09.251+05:30  INFO 10864 --- [AuditLogService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-01T11:56:10.784+05:30  INFO 10864 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-01T11:56:10.979+05:30  INFO 10864 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 185 ms. Found 1 JPA repository interface.
+2025-09-01T11:56:11.242+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2f41227d-e08c-35eb-8770-97057aeba850
+2025-09-01T11:56:11.832+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-09-01T11:56:11.846+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-01T11:56:11.846+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-01T11:56:11.927+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-01T11:56:11.929+05:30  INFO 10864 --- [AuditLogService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2674 ms
+2025-09-01T11:56:12.381+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-01T11:56:12.441+05:30  INFO 10864 --- [AuditLogService] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-01T11:56:12.483+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-01T11:56:12.814+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-01T11:56:12.857+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-01T11:56:13.324+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@41c587a1
+2025-09-01T11:56:13.326+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-01T11:56:13.405+05:30  WARN 10864 --- [AuditLogService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-01T11:56:13.427+05:30  INFO 10864 --- [AuditLogService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-01T11:56:14.529+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-01T11:56:14.623+05:30  INFO 10864 --- [AuditLogService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T11:56:15.018+05:30  WARN 10864 --- [AuditLogService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-01T11:56:16.046+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-09-01T11:56:16.084+05:30  INFO 10864 --- [AuditLogService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-01T11:56:16.136+05:30  WARN 10864 --- [AuditLogService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-01T11:56:16.174+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2025-09-01T11:56:16.302+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-01T11:56:16.340+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-01T11:56:16.352+05:30  INFO 10864 --- [AuditLogService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T11:56:16.365+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-01T11:56:16.366+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-01T11:56:16.366+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-01T11:56:16.366+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-01T11:56:16.366+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-01T11:56:16.366+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-01T11:56:16.366+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-01T11:56:16.730+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-01T11:56:16.733+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-01T11:56:16.735+05:30  INFO 10864 --- [AuditLogService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-01T11:56:16.737+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756707976737 with initial instances count: 1
+2025-09-01T11:56:16.743+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application AUDITLOGSERVICE with eureka with status UP
+2025-09-01T11:56:16.745+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756707976744, current=UP, previous=STARTING]
+2025-09-01T11:56:16.747+05:30  INFO 10864 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T11:56:16.783+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-09-01T11:56:16.785+05:30  INFO 10864 --- [AuditLogService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2025-09-01T11:56:16.808+05:30  INFO 10864 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T11:56:16.812+05:30  INFO 10864 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Started AuditLogServiceApplication in 9.403 seconds (process running for 10.716)
+2025-09-01T11:56:17.424+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-01T11:56:17.424+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-01T11:56:17.430+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(9)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2025-09-01T12:01:16.382+05:30  INFO 10864 --- [AuditLogService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T12:06:16.398+05:30  INFO 10864 --- [AuditLogService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T12:06:58.957+05:30  INFO 10864 --- [AuditLogService] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-09-01T12:06:58.963+05:30  INFO 10864 --- [AuditLogService] [Thread-7] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application AUDITLOGSERVICE with eureka with status DOWN
+2025-09-01T12:06:58.963+05:30  INFO 10864 --- [AuditLogService] [Thread-7] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756708618963, current=DOWN, previous=UP]
+2025-09-01T12:06:58.963+05:30  INFO 10864 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T12:06:58.978+05:30  INFO 10864 --- [AuditLogService] [Thread-7] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-01T12:06:58.987+05:30  INFO 10864 --- [AuditLogService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-01T12:06:59.016+05:30  INFO 10864 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T12:06:59.038+05:30  INFO 10864 --- [AuditLogService] [Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T12:06:59.049+05:30  INFO 10864 --- [AuditLogService] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-01T12:06:59.061+05:30  INFO 10864 --- [AuditLogService] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-09-01T12:06:59.063+05:30  INFO 10864 --- [AuditLogService] [Thread-7] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-01T12:07:02.083+05:30  INFO 10864 --- [AuditLogService] [Thread-7] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-09-01T12:07:02.115+05:30  INFO 10864 --- [AuditLogService] [Thread-7] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - deregister  status: 200
+2025-09-01T12:07:02.116+05:30  INFO 10864 --- [AuditLogService] [Thread-7] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-09-01T12:07:03.435+05:30  INFO 10864 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Starting AuditLogServiceApplication using Java 21.0.7 with PID 10864 (D:\Capstone Project\AuditLogService\target\classes started by sss in D:\Capstone Project\AuditLogService)
+2025-09-01T12:07:03.435+05:30  INFO 10864 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-01T12:07:03.437+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:9093
+2025-09-01T12:07:03.437+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=AuditLogService, profiles=[default], label=null, version=577b693cfd8cfeb4cb55e085595edf2a58283140, state=
+2025-09-01T12:07:04.440+05:30  INFO 10864 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-01T12:07:04.450+05:30  INFO 10864 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 1 JPA repository interface.
+2025-09-01T12:07:04.541+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2f41227d-e08c-35eb-8770-97057aeba850
+2025-09-01T12:07:04.649+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-09-01T12:07:04.649+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-01T12:07:04.649+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-01T12:07:04.695+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-01T12:07:04.696+05:30  INFO 10864 --- [AuditLogService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1259 ms
+2025-09-01T12:07:04.833+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-01T12:07:04.835+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-01T12:07:04.848+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-01T12:07:04.850+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2025-09-01T12:07:04.929+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3cd13cc7
+2025-09-01T12:07:04.930+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2025-09-01T12:07:04.942+05:30  WARN 10864 --- [AuditLogService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-01T12:07:04.943+05:30  INFO 10864 --- [AuditLogService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-01T12:07:04.999+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-01T12:07:05.082+05:30  INFO 10864 --- [AuditLogService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T12:07:05.163+05:30  WARN 10864 --- [AuditLogService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-01T12:07:05.439+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-09-01T12:07:05.457+05:30  INFO 10864 --- [AuditLogService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-01T12:07:05.473+05:30  WARN 10864 --- [AuditLogService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-01T12:07:05.487+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2025-09-01T12:07:05.533+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-01T12:07:05.536+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-01T12:07:05.536+05:30  INFO 10864 --- [AuditLogService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T12:07:05.536+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-01T12:07:05.536+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-01T12:07:05.536+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-01T12:07:05.536+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-01T12:07:05.537+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-01T12:07:05.537+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-01T12:07:05.537+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-01T12:07:05.581+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-01T12:07:05.582+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-01T12:07:05.582+05:30  INFO 10864 --- [AuditLogService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-01T12:07:05.582+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756708625582 with initial instances count: 2
+2025-09-01T12:07:05.584+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application AUDITLOGSERVICE with eureka with status UP
+2025-09-01T12:07:05.584+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756708625584, current=UP, previous=STARTING]
+2025-09-01T12:07:05.585+05:30  INFO 10864 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T12:07:05.590+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-09-01T12:07:05.591+05:30  INFO 10864 --- [AuditLogService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2025-09-01T12:07:05.611+05:30  INFO 10864 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Started AuditLogServiceApplication in 3.296 seconds (process running for 659.515)
+2025-09-01T12:07:05.614+05:30  INFO 10864 --- [AuditLogService] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-09-01T12:07:05.622+05:30  INFO 10864 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T12:07:07.759+05:30  INFO 10864 --- [AuditLogService] [http-nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-01T12:07:07.760+05:30  INFO 10864 --- [AuditLogService] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-01T12:07:07.765+05:30  INFO 10864 --- [AuditLogService] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2025-09-01T12:10:06.647+05:30  INFO 10864 --- [AuditLogService] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-09-01T12:10:06.648+05:30  INFO 10864 --- [AuditLogService] [Thread-9] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application AUDITLOGSERVICE with eureka with status DOWN
+2025-09-01T12:10:06.648+05:30  INFO 10864 --- [AuditLogService] [Thread-9] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756708806648, current=DOWN, previous=UP]
+2025-09-01T12:10:06.648+05:30  INFO 10864 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T12:10:06.652+05:30  INFO 10864 --- [AuditLogService] [Thread-9] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-01T12:10:06.657+05:30  INFO 10864 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T12:10:06.661+05:30  INFO 10864 --- [AuditLogService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-01T12:10:06.665+05:30  INFO 10864 --- [AuditLogService] [Thread-9] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T12:10:06.666+05:30  INFO 10864 --- [AuditLogService] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2025-09-01T12:10:06.669+05:30  INFO 10864 --- [AuditLogService] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2025-09-01T12:10:06.670+05:30  INFO 10864 --- [AuditLogService] [Thread-9] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-01T12:10:09.672+05:30  INFO 10864 --- [AuditLogService] [Thread-9] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-09-01T12:10:09.692+05:30  INFO 10864 --- [AuditLogService] [Thread-9] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - deregister  status: 200
+2025-09-01T12:10:09.692+05:30  INFO 10864 --- [AuditLogService] [Thread-9] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-09-01T12:10:10.862+05:30  INFO 10864 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Starting AuditLogServiceApplication using Java 21.0.7 with PID 10864 (D:\Capstone Project\AuditLogService\target\classes started by sss in D:\Capstone Project\AuditLogService)
+2025-09-01T12:10:10.862+05:30  INFO 10864 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-01T12:10:10.865+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:9093
+2025-09-01T12:10:10.865+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=AuditLogService, profiles=[default], label=null, version=577b693cfd8cfeb4cb55e085595edf2a58283140, state=
+2025-09-01T12:10:11.482+05:30  INFO 10864 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-01T12:10:11.494+05:30  INFO 10864 --- [AuditLogService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 1 JPA repository interface.
+2025-09-01T12:10:11.603+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2f41227d-e08c-35eb-8770-97057aeba850
+2025-09-01T12:10:11.686+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-09-01T12:10:11.687+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-01T12:10:11.687+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-01T12:10:11.732+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-01T12:10:11.732+05:30  INFO 10864 --- [AuditLogService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 867 ms
+2025-09-01T12:10:11.857+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-01T12:10:11.861+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-01T12:10:11.875+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-01T12:10:11.877+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2025-09-01T12:10:11.997+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@39d8ea55
+2025-09-01T12:10:11.997+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2025-09-01T12:10:12.000+05:30  WARN 10864 --- [AuditLogService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-01T12:10:12.001+05:30  INFO 10864 --- [AuditLogService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-01T12:10:12.037+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-01T12:10:13.463+05:30  INFO 10864 --- [AuditLogService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T12:10:13.549+05:30  WARN 10864 --- [AuditLogService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-01T12:10:13.816+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-09-01T12:10:13.834+05:30  INFO 10864 --- [AuditLogService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-01T12:10:13.849+05:30  WARN 10864 --- [AuditLogService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-01T12:10:13.858+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2025-09-01T12:10:13.895+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-01T12:10:13.897+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-01T12:10:13.897+05:30  INFO 10864 --- [AuditLogService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-01T12:10:13.897+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-01T12:10:13.898+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-01T12:10:13.898+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-01T12:10:13.898+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-01T12:10:13.898+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-01T12:10:13.898+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-01T12:10:13.898+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-01T12:10:13.933+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-01T12:10:13.933+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-01T12:10:13.934+05:30  INFO 10864 --- [AuditLogService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-01T12:10:13.934+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756708813934 with initial instances count: 2
+2025-09-01T12:10:13.936+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application AUDITLOGSERVICE with eureka with status UP
+2025-09-01T12:10:13.936+05:30  INFO 10864 --- [AuditLogService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756708813936, current=UP, previous=STARTING]
+2025-09-01T12:10:13.936+05:30  INFO 10864 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T12:10:13.940+05:30  INFO 10864 --- [AuditLogService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-09-01T12:10:13.941+05:30  INFO 10864 --- [AuditLogService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2025-09-01T12:10:13.956+05:30  INFO 10864 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T12:10:13.964+05:30  INFO 10864 --- [AuditLogService] [restartedMain] c.w.archana.AuditLogServiceApplication   : Started AuditLogServiceApplication in 4.176 seconds (process running for 847.867)
+2025-09-01T12:10:13.966+05:30  INFO 10864 --- [AuditLogService] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-09-01T12:10:20.010+05:30  INFO 10864 --- [AuditLogService] [http-nio-8084-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-01T12:10:20.010+05:30  INFO 10864 --- [AuditLogService] [http-nio-8084-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-01T12:10:20.015+05:30  INFO 10864 --- [AuditLogService] [http-nio-8084-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2025-09-01T12:11:32.887+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(36)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T12:11:32.894+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(37)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T12:11:32.896+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(38)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T12:11:32.896+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(36)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application AUDITLOGSERVICE with eureka with status DOWN
+2025-09-01T12:11:32.896+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(36)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756708892896, current=DOWN, previous=UP]
+2025-09-01T12:11:32.897+05:30  INFO 10864 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084: registering service...
+2025-09-01T12:11:32.901+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(36)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-01T12:11:32.909+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(41)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T12:11:32.909+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(42)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T12:11:32.914+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(43)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T12:11:32.916+05:30  INFO 10864 --- [AuditLogService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown aborted with one or more requests still active
+2025-09-01T12:11:32.920+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(32)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T12:11:32.941+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(44)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-01T12:11:32.956+05:30  INFO 10864 --- [AuditLogService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_AUDITLOGSERVICE/DESKTOP-EM164SF:AuditLogService:8084 - registration status: 204
+2025-09-01T12:11:32.910+05:30  WARN 10864 --- [AuditLogService] [RMI TCP Connection(36)-127.0.0.1] org.apache.tomcat.util.net.Acceptor      : Interrupt was received while waiting for the acceptor thread [http-nio-8084-Acceptor] to stop
+
+java.lang.InterruptedException: null
+	at java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer.tryAcquireSharedNanos(AbstractQueuedSynchronizer.java:1133) ~[na:na]
+	at java.base/java.util.concurrent.CountDownLatch.await(CountDownLatch.java:276) ~[na:na]
+	at org.apache.tomcat.util.net.Acceptor.stopMillis(Acceptor.java:184) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.util.net.NioEndpoint.stopInternal(NioEndpoint.java:328) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.util.net.AbstractEndpoint.stop(AbstractEndpoint.java:1522) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.coyote.AbstractProtocol.stop(AbstractProtocol.java:721) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.connector.Connector.stopInternal(Connector.java:1123) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.StandardService.removeConnector(StandardService.java:299) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.lambda$removeServiceConnectors$1(TomcatWebServer.java:173) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.doWithConnectors(TomcatWebServer.java:192) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.removeServiceConnectors(TomcatWebServer.java:170) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.stop(TomcatWebServer.java:358) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.boot.web.servlet.context.WebServerStartStopLifecycle.stop(WebServerStartStopLifecycle.java:53) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.context.SmartLifecycle.stop(SmartLifecycle.java:120) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStop(DefaultLifecycleProcessor.java:463) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.stop(DefaultLifecycleProcessor.java:618) ~[spring-context-6.2.10.jar:6.2.10]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[na:na]
+	at org.springframework.context.support.DefaultLifecycleProcessor.stopBeans(DefaultLifecycleProcessor.java:432) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.DefaultLifecycleProcessor.onClose(DefaultLifecycleProcessor.java:323) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1172) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:179) ~[spring-boot-3.5.5.jar:3.5.5]
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1126) ~[spring-context-6.2.10.jar:6.2.10]
+	at org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin.shutdown(SpringApplicationAdminMXBeanRegistrar.java:160) ~[spring-boot-3.5.5.jar:3.5.5]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at sun.reflect.misc.Trampoline.invoke(MethodUtil.java:64) ~[na:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at java.base/sun.reflect.misc.MethodUtil.invoke(MethodUtil.java:97) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.ConvertingMethod.invokeWithOpenReturn(ConvertingMethod.java:193) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.ConvertingMethod.invokeWithOpenReturn(ConvertingMethod.java:175) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.MXBeanIntrospector.invokeM2(MXBeanIntrospector.java:115) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.MXBeanIntrospector.invokeM2(MXBeanIntrospector.java:52) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.MBeanIntrospector.invokeM(MBeanIntrospector.java:236) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.PerInterface.invoke(PerInterface.java:138) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.MBeanSupport.invoke(MBeanSupport.java:252) ~[na:na]
+	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.invoke(DefaultMBeanServerInterceptor.java:803) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.invoke(JmxMBeanServer.java:802) ~[na:na]
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.doOperation(RMIConnectionImpl.java:1472) ~[na:na]
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl$PrivilegedOperation.run(RMIConnectionImpl.java:1310) ~[na:na]
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.doPrivilegedOperation(RMIConnectionImpl.java:1405) ~[na:na]
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.invoke(RMIConnectionImpl.java:829) ~[na:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360) ~[na:na]
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200) ~[na:na]
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197) ~[na:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714) ~[na:na]
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196) ~[na:na]
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598) ~[na:na]
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844) ~[na:na]
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721) ~[na:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) ~[na:na]
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2025-09-01T12:11:33.004+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(36)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01T12:11:33.005+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(36)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2025-09-01T12:11:33.009+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(36)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2025-09-01T12:11:33.010+05:30  INFO 10864 --- [AuditLogService] [RMI TCP Connection(36)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
